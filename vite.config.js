@@ -23,14 +23,61 @@ function htmlPartials() {
   }
 }
 
+const FEED = 'https://drkristak.substack.com/feed'
+let feedCache
+
+const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;')
+const unwrap = (s = '') => s.replace(/^<!\[CDATA\[|\]\]>$/g, '').trim()
+const field = (xml, tag) => unwrap((xml.match(new RegExp(`<${tag}[^>]*>([\\s\\S]*?)</${tag}>`)) || [])[1])
+
+// Reads the Substack RSS feed at build time. Never fails the build: if the
+// feed is unreachable the page falls back to a link to Substack.
+async function loadPosts() {
+  if (feedCache) return feedCache
+  try {
+    const res = await fetch(FEED, { headers: { 'user-agent': 'Mozilla/5.0 (site build)' }, signal: AbortSignal.timeout(15000) })
+    if (!res.ok) throw new Error(`HTTP ${res.status}`)
+    const xml = await res.text()
+    feedCache = [...xml.matchAll(/<item>([\s\S]*?)<\/item>/g)].map(([, item]) => ({
+      title: field(item, 'title'),
+      link: field(item, 'link'),
+      date: new Date(field(item, 'pubDate')),
+      summary: field(item, 'description'),
+    }))
+  } catch (err) {
+    console.warn(`[substack] could not read feed (${err.message}); rendering fallback`)
+    feedCache = []
+  }
+  return feedCache
+}
+
+function substackPosts() {
+  return {
+    name: 'substack-posts',
+    transformIndexHtml: {
+      order: 'pre',
+      async handler(html) {
+        if (!html.includes('<!--substack-posts-->')) return html
+        const posts = await loadPosts()
+        const fmt = new Intl.DateTimeFormat('en-US', { dateStyle: 'long', timeZone: 'UTC' })
+        const out = posts.length
+          ? posts.map((p) => `<article class="card"><p class="text-sm font-semibold text-ink"><time datetime="${p.date.toISOString()}">${fmt.format(p.date)}</time></p><h2 class="mt-1 text-2xl text-blue"><a class="hover:underline" href="${esc(p.link)}" target="_blank" rel="noopener">${esc(p.title)}<span class="sr-only"> (opens in a new tab)</span></a></h2>${p.summary ? `<p class="mt-2">${esc(p.summary)}</p>` : ''}<a class="link mt-auto pt-4" href="${esc(p.link)}" target="_blank" rel="noopener">Read on Substack<span class="sr-only">: ${esc(p.title)}</span></a></article>`).join('\n')
+          : '<p class="card md:col-span-2">Posts are on Substack. Use the button above to read them.</p>'
+        return html.replace('<!--substack-posts-->', out)
+      },
+    },
+  }
+}
+
 export default defineConfig({
-  plugins: [tailwindcss(), htmlPartials()],
+  plugins: [tailwindcss(), htmlPartials(), substackPosts()],
   build: {
     rollupOptions: {
       input: {
         main: resolve('index.html'),
         resume: resolve('resume.html'),
         projects: resolve('projects.html'),
+        writing: resolve('writing.html'),
         notFound: resolve('404.html'),
       },
     },

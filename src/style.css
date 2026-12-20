@@ -9,8 +9,8 @@
   --color-grey-pale: #f1f2f3;
   --color-michigan: #041e42;
   /* contrast accents */
-  --color-green: #1f7a4d;
   --color-yellow: #f5c518;
+  --color-yellow-dark: #d9a900;
 }
 
 @layer base {
@@ -23,9 +23,9 @@
   .nav-link { @apply rounded-2xl px-3 py-1 text-ink hover:bg-white; }
   .nav-link[aria-current="page"] { @apply bg-white font-semibold shadow-[inset_0_-3px_0_var(--color-yellow)]; }
   .btn { @apply inline-flex items-center gap-2 rounded-xl bg-grey px-4 py-2 text-white no-underline hover:bg-blue; }
-  .btn-accent { @apply bg-green hover:bg-blue; }
+  .btn-accent { @apply bg-yellow font-semibold text-ink hover:bg-blue hover:text-white; }
   .panel { @apply mx-auto my-4 w-11/12 max-w-6xl border-2 border-grey p-4; }
   .section-title { @apply mb-4 text-center text-3xl font-semibold tracking-wide text-blue; }
-  .card { @apply flex flex-col rounded-2xl border-2 border-grey-light bg-white p-5 shadow-sm; }
-  .link { @apply text-blue underline underline-offset-2 hover:text-green; }
+  .card { @apply flex flex-col rounded-2xl border-2 border-l-[6px] border-grey-light border-l-yellow bg-white p-5 shadow-sm; }
+  .link { @apply text-blue underline underline-offset-2 hover:text-blue-dark; }
 }
