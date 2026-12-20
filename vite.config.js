@@ -57,13 +57,17 @@ function substackPosts() {
     transformIndexHtml: {
       order: 'pre',
       async handler(html) {
-        if (!html.includes('<!--substack-posts-->')) return html
+        if (!html.includes('<!--substack-')) return html
         const posts = await loadPosts()
         const fmt = new Intl.DateTimeFormat('en-US', { dateStyle: 'long', timeZone: 'UTC' })
         const out = posts.length
           ? posts.map((p) => `<article class="card"><p class="text-sm font-semibold text-ink"><time datetime="${p.date.toISOString()}">${fmt.format(p.date)}</time></p><h2 class="mt-1 text-2xl text-blue"><a class="hover:underline" href="${esc(p.link)}" target="_blank" rel="noopener">${esc(p.title)}<span class="sr-only"> (opens in a new tab)</span></a></h2>${p.summary ? `<p class="mt-2">${esc(p.summary)}</p>` : ''}<a class="link mt-auto pt-4" href="${esc(p.link)}" target="_blank" rel="noopener">Read on Substack<span class="sr-only">: ${esc(p.title)}</span></a></article>`).join('\n')
           : '<p class="card md:col-span-2">Posts are on Substack. Use the button above to read them.</p>'
-        return html.replace('<!--substack-posts-->', out)
+        const [p] = posts
+        const latest = p
+          ? `<a class="card no-underline hover:border-blue" href="${esc(p.link)}" target="_blank" rel="noopener"><p class="text-sm font-semibold">Latest essay &middot; <time datetime="${p.date.toISOString()}">${fmt.format(p.date)}</time></p><h3 class="mt-1 text-xl text-blue">${esc(p.title)}<span class="sr-only"> (opens in a new tab)</span></h3>${p.summary ? `<p class="mt-2">${esc(p.summary)}</p>` : ''}<span class="mt-auto pt-4 font-semibold text-blue-dark">Read on Substack &rarr;</span></a>`
+          : '<a class="card no-underline hover:border-blue" href="/essays.html"><p class="text-sm font-semibold">Essays</p><h3 class="mt-1 text-xl text-blue">Read my essays</h3><span class="mt-auto pt-4 font-semibold text-blue-dark">See all essays &rarr;</span></a>'
+        return html.replace('<!--substack-posts-->', out).replace('<!--substack-latest-->', latest)
       },
     },
   }
@@ -77,7 +81,7 @@ export default defineConfig({
         main: resolve('index.html'),
         resume: resolve('resume.html'),
         projects: resolve('projects.html'),
-        writing: resolve('writing.html'),
+        essays: resolve('essays.html'),
         notFound: resolve('404.html'),
       },
     },

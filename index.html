@@ -5,14 +5,14 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
   <title>Krista Kernodle | Scientist, Data Engineer, Solutions Engineer</title>
-  <meta name="description" content="Krista Kernodle is a Sr Solutions Engineer at Databricks. PhD neuroscientist turned data engineer, working on experimental data for industry scientists." />
+  <meta name="description" content="Krista Kernodle is a Sr Solutions Engineer at Databricks. PhD neuroscientist turned solutions engineer, turning AI platform capabilities into enterprise outcomes." />
   <link rel="canonical" href="https://kristakernodle.com/" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Krista Kernodle" />
   <meta property="og:title" content="Krista Kernodle | Scientist, Data Engineer, Solutions Engineer" />
-  <meta property="og:description" content="Krista Kernodle is a Sr Solutions Engineer at Databricks. PhD neuroscientist turned data engineer, working on experimental data for industry scientists." />
+  <meta property="og:description" content="Krista Kernodle is a Sr Solutions Engineer at Databricks. PhD neuroscientist turned solutions engineer, turning AI platform capabilities into enterprise outcomes." />
   <meta property="og:url" content="https://kristakernodle.com/" />
-  <meta property="og:image" content="https://kristakernodle.com/assets/images/scienceHero.webp" />
+  <meta property="og:image" content="https://kristakernodle.com/assets/images/profile.webp" />
   <meta name="twitter:card" content="summary" />
   <script type="module" src="/src/main.js"></script>
 </head>
@@ -20,34 +20,46 @@
   <!--include:header home=aria-current="page" -->
 
   <main id="main">
-    <section class="panel bg-grey-light/25 text-center">
-      <h1 class="text-3xl text-blue">Krista Kernodle</h1>
-      <p class="text-xl">Scientist <span aria-hidden="true">|</span><span class="sr-only">,</span> Data Engineer <span aria-hidden="true">|</span><span class="sr-only">,</span> Solutions Engineer</p>
-    </section>
-
-    <section class="mx-auto flex w-11/12 max-w-md flex-col items-center md:max-w-4xl md:flex-row md:items-start md:gap-6 xl:max-w-6xl">
-      <img class="max-w-xs p-4 md:w-2/5 xl:max-w-sm" src="/assets/images/scienceHero.webp" width="900" height="1315" alt="Illustration of scientists" fetchpriority="high">
-      <div class="space-y-4 bg-grey-pale p-6 text-ink md:w-3/5 2xl:text-lg">
-        <p>Krista completed her BS in mathematics at UC Irvine where she pursued research ranging from computational biology and genetics to neuroscience and memory. Building on her experience in UC LEADS, she completed a PhD in Neuroscience at the University of Michigan studying genotype-phenotype relationships in a mouse model of dystonia.</p>
-        <p>She then spent several years at TetraScience as a Data Engineer and Data Architect, moving from analyzing experimental data to building the infrastructure that makes that analysis possible.</p>
-        <p>Krista now works at Databricks as a Sr Solutions Engineer, partnering with industry scientists and business leaders to create solutions for experimental data and lab operations.</p>
-        <div class="flex flex-wrap gap-3 pt-2">
-          <a class="btn btn-accent" href="/resume.html">Resume</a>
-          <a class="btn" href="/projects.html">Projects</a>
-          <a class="btn" href="https://www.linkedin.com/in/kristakernodle/" target="_blank" rel="noopener">LinkedIn</a>
+    <section class="mx-auto flex w-11/12 max-w-6xl flex-col items-center gap-8 py-10 md:flex-row md:gap-12 md:py-16">
+      <img class="aspect-square w-[min(70vw,18rem)] shrink-0 rounded-full border-4 border-yellow object-cover md:order-2 md:w-72 lg:w-96" src="/assets/images/profile.webp" width="800" height="800" alt="Portrait of Krista Kernodle" fetchpriority="high">
+      <div class="text-center md:order-1 md:text-left">
+        <h1 class="text-4xl font-bold text-blue md:text-5xl lg:text-6xl">Krista Kernodle</h1>
+        <p class="mt-2 text-xl font-semibold md:text-2xl">Sr Solutions Engineer at Databricks</p>
+        <p class="mt-4 max-w-xl text-lg md:text-xl">PhD neuroscientist turned solutions engineer, turning AI platform capabilities into enterprise outcomes.</p>
+        <div class="mt-6 flex flex-wrap items-center justify-center gap-x-6 gap-y-3 md:justify-start">
+          <a class="btn btn-accent text-lg" href="/resume.html">View resume</a>
+          <a class="link text-lg font-semibold no-underline hover:underline" href="/projects.html">Projects <span aria-hidden="true">&rarr;</span></a>
+          <a class="link text-lg font-semibold no-underline hover:underline" href="/essays.html">Essays <span aria-hidden="true">&rarr;</span></a>
         </div>
       </div>
     </section>
 
-    <section class="mx-auto my-8 grid w-11/12 max-w-6xl gap-4 md:grid-cols-2">
-      <a class="card no-underline hover:border-blue" href="/projects.html">
-        <h2 class="text-2xl text-blue">Projects</h2>
-        <p class="mt-2">My dissertation on a mouse model of DYT1 dystonia, published research, and open-source code.</p>
-      </a>
-      <a class="card no-underline hover:border-blue" href="/writing.html">
-        <h2 class="text-2xl text-blue">Writing</h2>
-        <p class="mt-2">Where lab data infrastructure is headed as AI takes a bigger role in labs, written from between bench scientists and data engineers.</p>
-      </a>
+    <section class="bg-grey-pale py-4" aria-label="Career">
+      <p class="mx-auto w-11/12 max-w-6xl text-center font-semibold">Databricks <span class="mx-1 text-yellow-dark" aria-hidden="true">&bull;</span> Scitara <span class="mx-1 text-yellow-dark" aria-hidden="true">&bull;</span> TetraScience <span class="mx-1 text-yellow-dark" aria-hidden="true">&bull;</span> University of Michigan <span class="mx-1 text-yellow-dark" aria-hidden="true">&bull;</span> UC Irvine</p>
+    </section>
+
+    <section class="mx-auto w-11/12 max-w-3xl space-y-4 py-12 text-lg" aria-labelledby="about">
+      <h2 id="about" class="section-title">About</h2>
+      <p>Krista completed her BS in mathematics at UC Irvine where she pursued research ranging from computational biology and genetics to neuroscience and memory. Building on her experience in UC LEADS, she completed a PhD in Neuroscience at the University of Michigan studying genotype-phenotype relationships in a mouse model of dystonia.</p>
+      <p>She then spent several years at TetraScience as a Data Engineer and Data Architect, moving from analyzing experimental data to building the infrastructure that makes that analysis possible.</p>
+      <p>Krista now works at Databricks as a Sr Solutions Engineer, partnering with industry scientists and business leaders to create solutions for experimental data and lab operations.</p>
+    </section>
+
+    <section class="mx-auto w-11/12 max-w-6xl pb-14" aria-labelledby="featured">
+      <h2 id="featured" class="section-title">Featured</h2>
+      <div class="grid gap-4 md:grid-cols-3">
+        <!--substack-latest-->
+        <a class="card no-underline hover:border-blue" href="https://deepblue.lib.umich.edu/items/3209d774-472e-4729-8a63-174390888790" target="_blank" rel="noopener">
+          <p class="text-sm font-semibold">PhD dissertation &middot; 2021</p>
+          <h3 class="mt-1 text-xl text-blue">Behavioral characterization of the Dlx-CKO mouse model of DYT1 dystonia<span class="sr-only"> (opens in a new tab)</span></h3>
+          <span class="mt-auto pt-4 font-semibold text-blue-dark">Read on Deep Blue <span aria-hidden="true">&rarr;</span></span>
+        </a>
+        <a class="card no-underline hover:border-blue" href="/documents/KristaKernodle_Resume.pdf" target="_blank" rel="noopener">
+          <p class="text-sm font-semibold">Resume</p>
+          <h3 class="mt-1 text-xl text-blue">Experience in scientific data, from instrument to AI-ready pipeline<span class="sr-only"> (PDF, opens in a new tab)</span></h3>
+          <span class="mt-auto pt-4 font-semibold text-blue-dark">Download PDF <span aria-hidden="true">&darr;</span></span>
+        </a>
+      </div>
     </section>
   </main>
 
