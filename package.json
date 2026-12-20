@@ -1,5 +1,8 @@
 {
-  "version": "0.0.0",
+  "name": "personal-website",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
   "scripts": {
     "start": "vite",
     "dev": "vite",
@@ -7,9 +10,8 @@
     "serve": "vite preview"
   },
   "devDependencies": {
-    "autoprefixer": "^10.2.6",
-    "postcss": "^8.3.5",
-    "tailwindcss": "^2.2.4",
-    "vite": "^2.4.0"
+    "@tailwindcss/vite": "^4.3.5",
+    "tailwindcss": "^4.3.5",
+    "vite": "^8.4.4"
   }
 }

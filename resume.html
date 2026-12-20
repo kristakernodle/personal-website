@@ -1,387 +1,86 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
   <meta charset="UTF-8" />
-  <link rel="icon" type="image/svg+xml" href="./assets/icons/favicon.svg" />
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Resume</title>
-  <link rel="stylesheet" href="./style.css">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <title>Resume | Krista Kernodle</title>
+  <meta name="description" content="Resume of Krista Kernodle: Databricks, TetraScience, PhD in Neuroscience from the University of Michigan, BS in Mathematics from UC Irvine." />
+  <link rel="canonical" href="https://kristakernodle.com/resume.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Krista Kernodle" />
+  <meta property="og:title" content="Resume | Krista Kernodle" />
+  <meta property="og:description" content="Resume of Krista Kernodle: Databricks, TetraScience, PhD in Neuroscience from the University of Michigan, BS in Mathematics from UC Irvine." />
+  <meta property="og:url" content="https://kristakernodle.com/resume.html" />
+  <meta property="og:image" content="https://kristakernodle.com/assets/images/scienceHero.webp" />
+  <meta name="twitter:card" content="summary" />
+  <script type="module" src="/src/main.js"></script>
 </head>
-
 <body>
-  <header class="bg-customGrey-light p-5 px-3">
+  <!--include:header resume=aria-current="page" -->
 
-      <nav class="container mx-auto flex w-11/12 lg:max-w-6xl">
-        <a class="mr-auto" href="#"><img class="w-28 lg:w-36" src="./assets/icons/kernodle_logo.svg" alt="Krista Kernodle"></a>
-        
-        <div class="sm:hidden">
-          <button class="navbar-burger">
-            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
-            </svg>
-          </button>
-        </div>
-        
-        <div class="hidden sm:flex sm:gap-2 sm:text-lg lg:text-xl">
-          <a class="nav-button" href="./index.html">Home</a>
-          <a class="nav-button" href="#">Resume</a>
-          <a class="nav-button" href="#">Dissertation</a>
-          <a class="nav-button" href="#">Projects</a>
-        </div>
-      </nav>
+  <main id="main">
+    <section class="panel bg-grey-light/25 text-center">
+      <h1 class="text-3xl text-blue">Krista Kernodle</h1>
+      <p class="pb-3 text-xl">Scientist, Data Engineer, Solutions Engineer</p>
+      <a class="btn btn-accent text-xl" href="/documents/KristaKernodle_Resume.pdf" target="_blank" rel="noopener">Download PDF
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M3 17a1 1 0 011-1h12a1 1 0 110 2H4a1 1 0 01-1-1zm3.293-7.707a1 1 0 011.414 0L9 10.586V3a1 1 0 112 0v7.586l1.293-1.293a1 1 0 111.414 1.414l-3 3a1 1 0 01-1.414 0l-3-3a1 1 0 010-1.414z" clip-rule="evenodd" /></svg>
+      </a>
+    </section>
 
-    <div class="hidden navbar-menu">
-      <div class="navbar-backdrop fixed inset-0 bg-customGrey-dark opacity-75"></div>
-      
-      <nav class="fixed top-0 left-0 bottom-0 flex flex-col w-5/6 bg-customGrey-light overflow-y-auto">
-        <div class="flex items-center m-3 mt-5">
-          <a class="mr-auto" href="#"><img class="w-28" src="./assets/icons/kernodle_logo.svg" alt="Krista Kernodle"></a>
-          <button class="navbar-close -mt-2">
-            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
-            </svg>
-          </button>
-        </div>
-        
-        <div class="m-3 text-2xl">
-          <ul>
-            <li class="mb-3"><a class="nav-button" href="#">Home</a></li>
-            <li class="mb-3"><a class ="nav-button" href="#">Resume</a></li>
-            <li class="mb-3"><a class ="nav-button" href="#">Dissertation</a></li>
-            <li class="mb-3"><a class ="nav-button" href="#">Projects</a></li>
-          </ul>
-        </div>
-        
-        <div class="mt-auto">
-          <p class="text-customGrey-dark text-center mb-3">Copyright © 2021</p>
-        </div>
-      </nav>
-    </div>
-  </header>
+    <section class="mx-auto w-11/12 max-w-4xl pb-6" aria-labelledby="exp">
+      <h2 id="exp" class="section-title">Experience</h2>
+      <ol class="space-y-4">
+        <!-- TODO: add start/end dates and bullet points from LinkedIn (not reachable from the build environment) -->
+        <li class="card"><h3 class="text-xl font-bold">Sr Solutions Engineer</h3><p class="text-green font-semibold">Databricks</p><p class="mt-2">Partner with industry scientists and business leaders to create solutions for experimental data and lab operations.</p></li>
+        <li class="card"><h3 class="text-xl font-bold">Data Engineer, then Data Architect</h3><p class="text-green font-semibold">TetraScience</p><p class="mt-2">Moved from analyzing experimental data to building the infrastructure that makes that analysis possible.</p></li>
+        <li class="card"><h3 class="text-xl font-bold">Consultant <span class="font-normal">&middot; 2019&ndash;2021</span></h3><p class="text-green font-semibold">miLEAD Consulting, Ann Arbor, MI</p><p class="mt-2">Worked on a team of three consultants for local clients on market analysis, competitive intelligence, and grant writing.</p></li>
+        <li class="card"><h3 class="text-xl font-bold">Member <span class="font-normal">&middot; 2017&ndash;2020</span></h3><p class="text-green font-semibold">Wolverine Venture Fund, Ann Arbor, MI</p><p class="mt-2">Student-led evergreen VC fund. Screened 100+ companies a year, pitched those with investment potential, and taught sessions on term sheets, returns, and basic finance.</p></li>
+      </ol>
+    </section>
 
-  <main>
-    <div class="div-primary">
-      <h1 class="text-customBlue text-3xl">Krista Kernodle</h1>
-      <p class="text-xl pb-3">Scientist | Developer | Intrapraneur</p>
-      <a class="inline-block text-xl button-grey-dark" href="./assets/documents/KristaKernodle_Resume.pdf" target="_blank">
-        <div class="flex gap-2 items-center content-center">
-            <p>Resume</p>
-            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" viewBox="0 0 20 20" fill="currentColor">
-                <path fill-rule="evenodd" d="M3 17a1 1 0 011-1h12a1 1 0 110 2H4a1 1 0 01-1-1zm3.293-7.707a1 1 0 011.414 0L9 10.586V3a1 1 0 112 0v7.586l1.293-1.293a1 1 0 111.414 1.414l-3 3a1 1 0 01-1.414 0l-3-3a1 1 0 010-1.414z" clip-rule="evenodd" />
-            </svg>
-        </div>
-    </a>
-    </div>
-
-    <div class="container mx-auto w-11/12 pb-2">
-      <p class="text-customBlue text-3xl text-center">EDUCATION</p>
-      <div class="flex flex-col items-center content-center">
-        <div class="flex items-center gap-3 p-2">
-          <img class="rounded-5x max-w-2xs" src="./assets/images/NGPCohort_2015.jpeg" alt="NGP 2015 Cohort">
-          
-          <div class="text-center">
-            <p class="text-2xl">2015</p>
-            <p class="text-2xl">2021</p>
-            <p class="text-m">PhD in Neuroscience</p>
-            <p class="text-m">University of Michigan</p>
-          </div>
-        </div>
-        
-        <div class="bg-customGrey-dark text-customWhite rounded-4x text-center w-4/5 pb-2">
-          <p class="font-bold text-lg">Systems || Behavioral</p>
-          <ul class="text-sm">
-            <li>1 publication (1 addition in process)</li>
+    <section class="mx-auto w-11/12 max-w-4xl pb-6" aria-labelledby="edu">
+      <h2 id="edu" class="section-title">Education</h2>
+      <div class="grid gap-4 md:grid-cols-2">
+        <article class="card">
+          <img class="mb-3 rounded-2xl" src="/assets/images/NGPCohort_2015.webp" width="600" height="450" loading="lazy" alt="Neuroscience Graduate Program 2015 cohort">
+          <h3 class="text-xl font-bold">PhD in Neuroscience <span class="font-normal">&middot; 2015&ndash;2021</span></h3>
+          <p class="text-green font-semibold">University of Michigan</p>
+          <ul class="mt-2 list-disc pl-5">
+            <li>Systems and behavioral neuroscience</li>
             <li>Presented work nationally and internationally</li>
-            <li>NSF GRFP Honorable Mention 2015</li>
+            <li>NSF GRFP Honorable Mention, 2015</li>
           </ul>
-        </div>
-      </div>
-    </div>
-
-    <div class="info-div">
-      <p class="text-customBlack text-lg p-2 pb-5">I developed an Arduino-based behavioral task and performed a series of experiments and analyses to examine behavioral outcomes in a mouse model of Dystonia.</p>
-      <a class="button-grey-dark text-xl md:m-10" href="#" target="_blank">Dissertation</a>
-    </div>
-
-    <div class="container mx-auto w-11/12 pb-4">
-      <div class="flex flex-col items-center content-center">
-        <div class="flex flex-row-reverse items-center gap-3 p-2">
-          <img class="rounded-5x max-w-2xs" src="./assets/images/KristaBeach.jpg" alt="Krista at Beach">
-          
-          <div class="text-center">
-            <p class="text-2xl">2011</p>
-            <p class="text-2xl">2015</p>
-            <p class="text-m">BSc in Mathematics</p>
-            <p class="text-m">University of California, Irvine</p>
-          </div>
-        </div>
-        
-        <div class="bg-customGrey-dark text-customWhite rounded-4x text-center w-4/5 pb-2">
-          <p class="font-bold text-lg">Modeling || Statistics</p>
-          <ul class="text-sm">
+        </article>
+        <article class="card">
+          <img class="mb-3 rounded-2xl" src="/assets/images/KristaBeach.webp" width="383" height="286" loading="lazy" alt="Krista at the beach">
+          <h3 class="text-xl font-bold">BS in Mathematics <span class="font-normal">&middot; 2011&ndash;2015</span></h3>
+          <p class="text-green font-semibold">University of California, Irvine</p>
+          <ul class="mt-2 list-disc pl-5">
+            <li>Modeling and statistics; UC LEADS scholar</li>
             <li>Awarded 4 competitive scholarships</li>
             <li>Presented research 10+ times</li>
-            <li>Started calculus tutoring business with $24k annual income</li>
           </ul>
-        </div>
+        </article>
       </div>
-    </div>
+    </section>
 
-    <div class="container mx-auto w-11/12 pb-4">
-      <p class="text-customBlue text-3xl text-center">EXPERIENCE</p>
-      <div class="flex flex-col items-center content-center">
-        <div class="flex items-center gap-3 p-2">
-          <img class="max-w-2xs"  src="https://images.squarespace-cdn.com/content/v1/5a8b6261e45a7c673468e473/1568906891890-MDH6IT1VK1E0AJRFA7GP/Logo_blue+%281%29.png?format=1500w" alt="miLead logo">
-          <div class="text-center">
-            <p class="text-2xl">2019</p>
-            <p class="text-2xl">2021</p>
-            <p class="font-bold">CONSULTANT</p>
-            <p>miLead Consulting</p>
-            <p>Ann Arbor, MI</p>
-          </div>
-        </div>
-        
-        <div class="bg-customGrey-dark text-customWhite rounded-4x text-center w-4/5 p-2 text-sm">
-          <p>miLEAD Consulting is a non-profit organization working for clients in the Ann Arbor area.</p>
-          <p>I participated in several projects as a consultant, working with a team of three consultants to address clients' needs in the areas of market analysis, competitive intelligence, and grant writing.</p>
-        </div>
-      </div>
-    </div>
+    <section class="mx-auto w-11/12 max-w-4xl pb-6" aria-labelledby="pubs">
+      <h2 id="pubs" class="section-title">Publications</h2>
+      <ul class="space-y-3">
+        <li class="card"><p><strong>2019.</strong> Bova, A., Kernodle, K., et al. Automated Rat Single-Pellet Reaching with 3-Dimensional Reconstruction of Paw and Digit Trajectories. <em>J. Vis. Exp.</em> (149), e59979. <a class="link" href="https://doi.org/10.3791/59979" target="_blank" rel="noopener">doi:10.3791/59979</a></p></li>
+        <li class="card"><p><strong>In preparation.</strong> Dlx-CKO Mouse Model of Dystonia Displays Motor Performance and Motor Sequence Deficits with Relevance to Human Disease.</p></li>
+      </ul>
+    </section>
 
-    <div class="container mx-auto w-11/12 pb-4">
-      <div class="flex flex-col items-center content-center">
-        <div class="flex flex-row-reverse items-center gap-3 p-2">
-          <div class="bg-MichiganBlue rounded-4x">
-            <img class="max-w-3xs p-4"  src="http://zli.umich.edu/sites/default/files/fund-bottom-logo/wvf_-_transparent_background_logo_1.png" alt="Univerity of Michigan">
-          </div>
-          <div class="text-center">
-            <p class="text-2xl">2017</p>
-            <p class="text-2xl">2020</p>
-            <p class="font-bold">MEMBER</p>
-            <p>Wolverine Venture Fund</p>
-            <p>Ann Arbor, MI</p>
-          </div>
-        </div>
-        
-        <div class="bg-customGrey-dark text-customWhite rounded-4x text-center w-4/5 p-2 text-sm">
-          <p>WVF is a student-led evergreen VC fund with a democratic process. I screened 100+ companies annually as potential targets and pitched those with investment potential. This fast paces process allowed me to develop decision making skills in the face of uncertainty. Interactions with c-suite executives during due diligence developed my business acumen and communication skills.</p>
-        </div>
-      </div>
-    </div>
-
-    <div class="container mx-auto w-11/12 pb-2">
-      <p class="text-customBlue text-3xl text-center">PUBLICATIONS</p>
-      <div class="flex flex-col items-center content-center">
-        <div class="flex items-center gap-3 p-2">
-          <div class="bg-customWhite rounded-4x">
-            <img class="max-w-4xs" src="./assets/icons/iconReview.svg" alt="review">
-          </div>
-          
-          <div class="text-center">
-            <p class="text-2xl">In Process</p>
-            <p class="text-m">Dlx-CKO Mouse Model of Dystonia Displays Motor Performance and Motor Sequence Deficits with Relevance to Human Disease.</p>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <div class="container mx-auto w-11/12 pb-2">
-      <div class="flex flex-col items-center content-center">
-        <div class="flex flex-row-reverse items-center gap-3 p-2">
-          <img class="rounded-4x max-w-3xs" src="https://www.jove.com/img/logo_share.jpg" alt="review">
-          <div class="text-center">
-            <p class="text-2xl">2019</p>
-            <p class="text-m">Bova, A., Kernodle, K., et al. Automated Rat Single-Pellet Reaching with 3-Dimensional Reconstruction of Paw and Digit Trajectories. J. Vis. Exp. (149), e59979, doi:10.3791/59979 (2019).</p>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <div class="container mx-auto w-11/12">
-      <p class="text-customBlue text-3xl text-center pb-2">SKILLS</p>
-      <div class="md:flex md:flex-row md:justify-center md:space-x-10 md:mx-auto">
-        <div class="flex flex-col items-center content-center">
-          <div class="container w-72 p-0.5">
-            <div class="flex flex-row px-4 py-1 border-2 justify-between">
-              <div>Python</div>
-              <div>
-                <span class="fa fa-star" aria-hidden="true"></span>
-                <span class="fa fa-star" aria-hidden="true"></span>
-                <span class="fa fa-star" aria-hidden="true"></span>
-                <span class="fa fa-star" aria-hidden="true"></span>
-                <span class="fa fa-star-o" aria-hidden="true"></span>
-              </div>
-            </div>
-          </div>
-  
-          <div class="container w-72 p-0.5">
-            <div class="flex flex-row px-4 py-1 border-2 justify-between">
-              <p>git</p>
-              <div>
-                <span class="fa fa-star" aria-hidden="true"></span>
-                <span class="fa fa-star" aria-hidden="true"></span>
-                <span class="fa fa-star" aria-hidden="true"></span>
-                <span class="fa fa-star-o" aria-hidden="true"></span>
-                <span class="fa fa-star-o" aria-hidden="true"></span>
-              </div>
-            </div>
-          </div>
-  
-          <div class="container w-72 p-0.5">
-            <div class="flex flex-row px-4 py-1 border-2 justify-between">
-              <p>PostgreSQL</p>
-              <div>
-                <span class="fa fa-star" aria-hidden="true"></span>
-                <span class="fa fa-star" aria-hidden="true"></span>
-                <span class="fa fa-star-o" aria-hidden="true"></span>
-                <span class="fa fa-star-o" aria-hidden="true"></span>
-                <span class="fa fa-star-o" aria-hidden="true"></span>
-              </div>
-            </div>
-          </div>
-  
-          <div class="container w-72 p-0.5">
-            <div class="flex flex-row px-4 py-1 border-2 justify-between">
-              <p>Linux</p>
-              <div>
-                <span class="fa fa-star" aria-hidden="true"></span>
-                <span class="fa fa-star-half-empty" aria-hidden="true"></span>
-                <span class="fa fa-star-o" aria-hidden="true"></span>
-                <span class="fa fa-star-o" aria-hidden="true"></span>
-                <span class="fa fa-star-o" aria-hidden="true"></span>
-              </div>
-            </div>
-          </div>
-        </div>
-  
-        <div class="flex flex-col items-center content-center">
-          <div class="container w-72 p-0.5">
-            <div class="flex flex-row px-4 py-1 border-2 justify-between">
-              <p>Communication</p>
-              <div>
-                <span class="fa fa-star" aria-hidden="true"></span>
-                <span class="fa fa-star" aria-hidden="true"></span>
-                <span class="fa fa-star" aria-hidden="true"></span>
-                <span class="fa fa-star" aria-hidden="true"></span>
-                <span class="fa fa-star-o" aria-hidden="true"></span>
-              </div>
-            </div>
-          </div>
-  
-          <div class="container w-72 p-0.5">
-            <div class="flex flex-row px-4 py-1 border-2 justify-between">
-              <p>Project Management</p>
-              <div>
-                <span class="fa fa-star" aria-hidden="true"></span>
-                <span class="fa fa-star" aria-hidden="true"></span>
-                <span class="fa fa-star" aria-hidden="true"></span>
-                <span class="fa fa-star-half-empty" aria-hidden="true"></span>
-                <span class="fa fa-star-o" aria-hidden="true"></span>
-              </div>
-            </div>
-          </div>
-  
-          <div class="container w-72 p-0.5">
-            <div class="flex flex-row px-4 py-1 border-2 justify-between">
-              <p>Primary Research</p>
-              <div>
-                <span class="fa fa-star" aria-hidden="true"></span>
-                <span class="fa fa-star" aria-hidden="true"></span>
-                <span class="fa fa-star" aria-hidden="true"></span>
-                <span class="fa fa-star-half-empty" aria-hidden="true"></span>
-                <span class="fa fa-star-o" aria-hidden="true"></span>
-              </div>
-            </div>
-          </div>
-  
-          <div class="container w-72 p-0.5">
-            <div class="flex flex-row px-4 py-1 border-2 justify-between">
-              <p>Market Research</p>
-              <div>
-                <span class="fa fa-star" aria-hidden="true"></span>
-                <span class="fa fa-star" aria-hidden="true"></span>
-                <span class="fa fa-star-half-empty" aria-hidden="true"></span>
-                <span class="fa fa-star-o" aria-hidden="true"></span>
-                <span class="fa fa-star-o" aria-hidden="true"></span>
-              </div>
-            </div>
-          </div>
-  
-        </div>
-      </div>
-
-    </div>
-
-
-    
-    <div class="info-div border-0">
-      <a class="inline-block text-xl button-grey-dark" href="./assets/documents/KristaKernodle_Resume.pdf" target="_blank">
-          <div class="flex gap-2 items-center content-center">
-              <p>Resume</p>
-              <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" viewBox="0 0 20 20" fill="currentColor">
-                  <path fill-rule="evenodd" d="M3 17a1 1 0 011-1h12a1 1 0 110 2H4a1 1 0 01-1-1zm3.293-7.707a1 1 0 011.414 0L9 10.586V3a1 1 0 112 0v7.586l1.293-1.293a1 1 0 111.414 1.414l-3 3a1 1 0 01-1.414 0l-3-3a1 1 0 010-1.414z" clip-rule="evenodd" />
-              </svg>
-          </div>
-      </a>
-    </div>
+    <section class="mx-auto w-11/12 max-w-4xl pb-10" aria-labelledby="skills">
+      <h2 id="skills" class="section-title">Skills</h2>
+      <ul class="flex flex-wrap justify-center gap-2">
+        <li class="rounded-full bg-grey-pale px-4 py-1">Python</li><li class="rounded-full bg-grey-pale px-4 py-1">SQL</li><li class="rounded-full bg-grey-pale px-4 py-1">Data engineering</li><li class="rounded-full bg-grey-pale px-4 py-1">Data architecture</li><li class="rounded-full bg-grey-pale px-4 py-1">Git</li><li class="rounded-full bg-grey-pale px-4 py-1">Linux</li><li class="rounded-full bg-grey-pale px-4 py-1">Communication</li><li class="rounded-full bg-grey-pale px-4 py-1">Project management</li><li class="rounded-full bg-grey-pale px-4 py-1">Market research</li>
+      </ul>
+    </section>
   </main>
 
-  <footer class="bg-customGrey-light p-3 mt-4 text-center">
-    <p class="text-customBlack pb-4">Find me on social media!</p>
-    
-    <div class="container max-w-sm flex justify-center gap-5 mx-auto">
-      <a href="https://www.linkedin.com/in/kristakernodle/" target="_blank" rel='noopener'><img class="w-7" src="./assets/icons/iconLinkedin.svg" alt="LinkedIn"></a>
-      <a href="https://www.instagram.com/maynerdy" target="_blank" rel='noopener'><img class="w-7" src="./assets/icons/iconInstagram.svg" alt="Instagram"></a>
-      <a href="https://github.com/kristakernodle" target="_blank" rel='noopener'><img class="w-7" src="./assets/icons/iconGithub.svg" alt="GitHub"></a>
-    </div>
-    
-    <p class="text-customWhite text-sm pt-4">Copyright © Krista Kernodle 2021 | <a href="shury.tech" target="_blank" rel='noopener'>shury.tech</a></p>
-  </footer>
+  <!--include:footer -->
 </body>
-
-<script>
-  // Burger menus
-document.addEventListener('DOMContentLoaded', function() {
-    // open
-    const burger = document.querySelectorAll('.navbar-burger');
-    const menu = document.querySelectorAll('.navbar-menu');
-
-    if (burger.length && menu.length) {
-        for (var i = 0; i < burger.length; i++) {
-            burger[i].addEventListener('click', function() {
-                for (var j = 0; j < menu.length; j++) {
-                    menu[j].classList.toggle('hidden');
-                }
-            });
-        }
-    }
-
-    // close
-    const close = document.querySelectorAll('.navbar-close');
-    const backdrop = document.querySelectorAll('.navbar-backdrop');
-
-    if (close.length) {
-        for (var i = 0; i < close.length; i++) {
-            close[i].addEventListener('click', function() {
-                for (var j = 0; j < menu.length; j++) {
-                    menu[j].classList.toggle('hidden');
-                }
-            });
-        }
-    }
-
-    if (backdrop.length) {
-        for (var i = 0; i < backdrop.length; i++) {
-            backdrop[i].addEventListener('click', function() {
-                for (var j = 0; j < menu.length; j++) {
-                    menu[j].classList.toggle('hidden');
-                }
-            });
-        }
-    }
-});
-</script>
-
 </html>
