@@ -10,4 +10,8 @@ npm run build    # output in dist/
 
 - Shared header and footer live in `partials/` and are inlined by a small plugin in `vite.config.js`.
 - Static files (PDF resume, `CNAME`, `robots.txt`, `sitemap.xml`) live in `public/`.
-- Deploys to GitHub Pages from `main` via `.github/workflows/deploy.yml`. DNS for `kristakernodle.com` must point at GitHub Pages.
+- No CI is used. Host with any static host that builds for you (Cloudflare Pages, Netlify, Vercel):
+  - Build command: `npm run build`
+  - Output directory: `dist`
+  - Node version: 22 (see `.nvmrc`)
+  - Then add `kristakernodle.com` as the custom domain and point DNS at the host.
