@@ -34,3 +34,24 @@ document.querySelectorAll('[data-carousel]').forEach((track) => {
     if (e.key === 'ArrowLeft') { e.preventDefault(); step(-1) }
   })
 })
+
+// Photo strip (mobile): advance to the next photo on a timer; pause while touched or hovered.
+document.querySelectorAll('[data-autoscroll]').forEach((track) => {
+  const reduce = window.matchMedia('(prefers-reduced-motion: reduce)')
+  const delay = Number(track.dataset.autoscroll) || 3000
+  let timer = null
+  const next = () => {
+    if (getComputedStyle(track).display === 'grid') return // desktop: static row
+    const w = track.firstElementChild.getBoundingClientRect().width + 12
+    const atEnd = track.scrollLeft + track.clientWidth >= track.scrollWidth - 4
+    track.scrollTo({ left: atEnd ? 0 : track.scrollLeft + w, behavior: 'smooth' })
+  }
+  const start = () => { if (!timer && !reduce.matches) timer = setInterval(next, delay) }
+  const stop = () => { clearInterval(timer); timer = null }
+  track.addEventListener('pointerdown', stop)
+  track.addEventListener('pointerup', () => setTimeout(start, delay))
+  track.addEventListener('mouseenter', stop)
+  track.addEventListener('mouseleave', start)
+  document.addEventListener('visibilitychange', () => (document.hidden ? stop() : start()))
+  start()
+})

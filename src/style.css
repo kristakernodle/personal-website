@@ -29,6 +29,9 @@
   .carousel { @apply flex snap-x snap-mandatory gap-4 overflow-x-auto md:grid md:grid-cols-3 md:overflow-visible; scrollbar-width: none; }
   .carousel::-webkit-scrollbar { display: none; }
   .carousel > * { @apply min-w-0 shrink-0 basis-full snap-center md:basis-auto; }
+  .photo-strip { @apply flex snap-x snap-mandatory gap-3 overflow-x-auto md:grid md:grid-cols-3 md:overflow-visible; scrollbar-width: none; }
+  .photo-strip::-webkit-scrollbar { display: none; }
+  .photo-strip > img { @apply min-w-0 shrink-0 basis-full snap-center md:basis-auto; }
   .card { @apply min-w-0 flex flex-col break-words rounded-2xl border-2 border-l-[6px] border-grey-light border-l-yellow bg-white p-5 shadow-sm; }
   .link { @apply text-blue underline underline-offset-2 hover:text-blue-dark; }
 }
