@@ -48,9 +48,9 @@
       <p>Krista now works at Databricks as a Sr Solutions Engineer, partnering with industry scientists and business leaders to create solutions for experimental data and lab operations.</p>
     </section>
 
-    <section class="mx-auto w-11/12 max-w-3xl pb-14" aria-labelledby="featured">
+    <section class="mx-auto w-11/12 max-w-6xl pb-14" aria-labelledby="featured">
       <h2 id="featured" class="section-title">Featured</h2>
-      <div class="grid gap-4">
+      <div class="carousel" data-carousel role="region" aria-roledescription="carousel" aria-label="Featured" tabindex="0">
         <!--substack-latest-->
         <a class="card no-underline hover:border-blue" href="https://www.tetrascience.com/tetraconnect/building-trust-through-unified-data-access" target="_blank" rel="noopener">
           <p class="text-sm font-semibold">Hosted &middot; TetraConnect &middot; 2024</p>
@@ -64,6 +64,10 @@
           <p class="mt-2">This work establishes cortically-dependent motor abnormalities in a genetic mouse model of dystonia.</p>
           <span class="mt-auto pt-4 font-semibold text-blue-dark">Read on Deep Blue <span aria-hidden="true">&rarr;</span></span>
         </a>
+      </div>
+      <div class="mt-4 flex justify-center gap-3 md:hidden">
+        <button type="button" class="btn" data-carousel-prev aria-label="Previous featured item">&larr; Previous</button>
+        <button type="button" class="btn" data-carousel-next aria-label="Next featured item">Next &rarr;</button>
       </div>
     </section>
   </main>

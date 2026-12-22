@@ -19,3 +19,18 @@ if (menu && openBtn) {
   })
 }
 document.querySelectorAll('[data-year]').forEach((el) => (el.textContent = new Date().getFullYear()))
+
+// Featured carousel (mobile): Previous/Next buttons and arrow keys scroll one card.
+document.querySelectorAll('[data-carousel]').forEach((track) => {
+  const root = track.parentElement
+  const step = (dir) => {
+    const card = track.firstElementChild
+    track.scrollBy({ left: dir * (card.getBoundingClientRect().width + 16), behavior: 'smooth' })
+  }
+  root.querySelector('[data-carousel-prev]')?.addEventListener('click', () => step(-1))
+  root.querySelector('[data-carousel-next]')?.addEventListener('click', () => step(1))
+  track.addEventListener('keydown', (e) => {
+    if (e.key === 'ArrowRight') { e.preventDefault(); step(1) }
+    if (e.key === 'ArrowLeft') { e.preventDefault(); step(-1) }
+  })
+})
