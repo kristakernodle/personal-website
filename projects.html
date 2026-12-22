@@ -43,16 +43,18 @@
       </article>
 
       <article class="card">
-        <img class="mb-4 aspect-[4/3] w-full rounded object-cover object-[50%_25%]" src="/assets/images/reaching-chamber.webp" width="1000" height="1007" loading="lazy" alt="Skilled reaching chamber with mirrors, a lamp and a camera on a white platform" />
+        <div class="mx-auto mb-4 grid w-full max-w-md grid-cols-2 gap-2">
+          <img class="aspect-[4/3] w-full rounded object-cover object-[50%_25%]" src="/assets/images/reaching-chamber.webp" width="1000" height="1007" loading="lazy" alt="Skilled reaching chamber with mirrors, a lamp and a camera on a white platform" />
+          <img class="aspect-[4/3] w-full rounded object-cover" src="/assets/images/reaching-controller.webp" width="1000" height="632" loading="lazy" alt="Inside the controller enclosure: an Arduino Mega with an Adafruit motor shield and screw terminals" />
+        </div>
         <p class="text-sm font-semibold text-blue-dark">PhD project &middot; Open-source hardware and firmware</p>
         <h2 class="mt-1 text-2xl text-blue">Automated skilled reaching box</h2>
         <p class="mt-2">Built during my PhD and open for anyone to use: an Arduino-controlled version of the mouse single-pellet reaching task. A handheld remote drives an actuator that moves a rod and presents sugar pellets, so each reach can be recorded on camera without a person handling the animal. The chamber follows Farr and Whishaw (2002) and the automated system follows Ellens et al. (2016). Wiring diagrams and firmware are free to reuse and adapt.</p>
-        <img class="mt-4 aspect-[4/3] w-full rounded object-cover" src="/assets/images/reaching-controller.webp" width="1000" height="632" loading="lazy" alt="Inside the controller enclosure: an Arduino Mega with an Adafruit motor shield and screw terminals" />
         <a class="link mt-auto pt-4" href="https://github.com/LeventhalLab/automatedSkilledReaching_arduino" target="_blank" rel="noopener">Code and wiring diagrams on GitHub<span class="sr-only"> (opens in a new tab)</span></a>
       </article>
 
       <article class="card">
-        <img class="mb-4 aspect-[4/3] w-full rounded object-cover" src="/assets/images/calibration-cube.webp" width="1000" height="502" loading="lazy" alt="A checkerboard cube suspended in a reaching box, seen directly and in the side mirrors" />
+        <img class="mx-auto mb-4 aspect-[4/3] w-full max-w-[14rem] rounded object-cover" src="/assets/images/calibration-cube.webp" width="1000" height="502" loading="lazy" alt="A checkerboard cube suspended in a reaching box, seen directly and in the side mirrors" />
         <p class="text-sm font-semibold text-blue-dark">PhD project &middot; Open-source MATLAB toolbox</p>
         <h2 class="mt-1 text-2xl text-blue">3D calibration for skilled reaching boxes</h2>
         <p class="mt-2">Developed during my PhD and open for anyone to use: a MATLAB toolbox that turns images of a multi-sided checkerboard and a mirror view into reconstruction parameters. Paired with DeepLabCut, it gives 3D paw and digit trajectories from video. It is not tied to DeepLabCut, so any calibration images with a checkerboard and at least one mirror will work. Co-developed with Dr. Daniel Leventhal.</p>
