@@ -24,38 +24,65 @@
   <main id="main">
     <section class="panel bg-grey-light/25 text-center">
       <h1 class="text-3xl text-blue">Projects</h1>
-      <p class="text-lg">Research, publications, and code.</p>
+      <p class="text-lg">Research, publications, and things I have built.</p>
     </section>
 
-    <section class="mx-auto my-6 grid w-11/12 max-w-6xl gap-4 md:grid-cols-2">
+    <section class="mx-auto mt-8 w-11/12 max-w-6xl">
+      <h2 class="section-title">Research and publications</h2>
+      <div class="mt-4 grid gap-4 md:grid-cols-2">
       <article class="card">
         <p class="text-sm font-semibold text-blue-dark">Publication &middot; Behavioural Brain Research, 2022</p>
-        <h2 class="mt-1 text-2xl text-blue">A dystonia mouse model with motor and sequencing deficits paralleling human disease</h2>
+        <h3 class="mt-1 text-2xl text-blue">A dystonia mouse model with motor and sequencing deficits paralleling human disease</h3>
         <p class="mt-2">Kernodle, K., Bakerian, A. M., Cropsey, A., Dauer, W. T., &amp; Leventhal, D. K. <em>Behavioural Brain Research</em>, 426, 113844.</p>
         <a class="link mt-auto pt-4" href="https://doi.org/10.1016/j.bbr.2022.113844" target="_blank" rel="noopener">doi:10.1016/j.bbr.2022.113844<span class="sr-only"> (opens in a new tab)</span></a>
       </article>
 
       <article class="card">
         <p class="text-sm font-semibold text-blue-dark">PhD dissertation &middot; University of Michigan</p>
-        <h2 class="mt-1 text-2xl text-blue">Identification of Complex Motor Abnormalities in a Mouse Model of Dystonia</h2>
-        <p class="mt-2">This work establishes cortically-dependent motor abnormalities in a genetic mouse model of dystonia. Behavioral characterization of a mouse model of DYT1/TOR1A dystonia to identify brain regions of interest for disease pathogenesis. Built an Arduino-based behavioral task and computational pipelines (Python, MATLAB, DeepLabCut) for high-throughput phenotyping and kinematic analysis. Committee chairs: Dr. Daniel Leventhal and Dr. William Dauer.</p>
+        <h3 class="mt-1 text-2xl text-blue">Identification of Complex Motor Abnormalities in a Mouse Model of Dystonia</h3>
+        <p class="mt-2">This work establishes cortically-dependent motor abnormalities in a genetic mouse model of dystonia. Built an Arduino-based behavioral task and computational pipelines (Python, MATLAB, DeepLabCut) for high-throughput phenotyping and kinematic analysis.</p>
         <a class="link mt-auto pt-4" href="https://deepblue.lib.umich.edu/items/3209d774-472e-4729-8a63-174390888790" target="_blank" rel="noopener">Read it on Deep Blue<span class="sr-only"> (opens in a new tab)</span></a>
       </article>
 
       <article class="card">
         <p class="text-sm font-semibold text-blue-dark">Publication &middot; JoVE, 2019</p>
-        <h2 class="mt-1 text-2xl text-blue">Automated rat single-pellet reaching with 3-dimensional reconstruction of paw and digit trajectories</h2>
+        <h3 class="mt-1 text-2xl text-blue">Automated rat single-pellet reaching with 3-dimensional reconstruction of paw and digit trajectories</h3>
         <p class="mt-2">Bova, A., Kernodle, K., et al. J. Vis. Exp. (149), e59979.</p>
         <a class="link mt-auto pt-4" href="https://doi.org/10.3791/59979" target="_blank" rel="noopener">doi:10.3791/59979<span class="sr-only"> (opens in a new tab)</span></a>
       </article>
+      </div>
+    </section>
+
+    <section class="mx-auto mb-10 mt-10 w-11/12 max-w-6xl">
+      <h2 class="section-title">Personal projects</h2>
+      <div class="mt-4 grid gap-4 md:grid-cols-2">
+      <article class="card">
+        <img class="mb-4 aspect-[4/3] w-full rounded object-cover object-[50%_25%]" src="/assets/images/reaching-chamber.webp" width="1000" height="1007" loading="lazy" alt="Skilled reaching chamber with mirrors, a lamp and a camera on a white platform" />
+        <p class="text-sm font-semibold text-blue-dark">Personal project &middot; Hardware and firmware</p>
+        <h3 class="mt-1 text-2xl text-blue">Automated skilled reaching box</h3>
+        <p class="mt-2">An Arduino-controlled version of the mouse single-pellet reaching task. A handheld remote drives an actuator that moves a rod and presents sugar pellets, so each reach can be recorded on camera without a person handling the animal. Based on the chamber design of Farr and Whishaw (2002) and the automated system of Ellens et al. (2016).</p>
+        <img class="mt-4 aspect-[4/3] w-full rounded object-cover" src="/assets/images/reaching-controller.webp" width="1000" height="632" loading="lazy" alt="Inside the controller enclosure: an Arduino Mega with an Adafruit motor shield and screw terminals" />
+        <a class="link mt-auto pt-4" href="https://github.com/LeventhalLab/automatedSkilledReaching_arduino" target="_blank" rel="noopener">Code and wiring diagrams on GitHub<span class="sr-only"> (opens in a new tab)</span></a>
+      </article>
 
       <article class="card">
+        <img class="mb-4 aspect-[4/3] w-full rounded object-cover" src="/assets/images/calibration-cube.webp" width="1000" height="502" loading="lazy" alt="A checkerboard cube suspended in a reaching box, seen directly and in the side mirrors" />
+        <p class="text-sm font-semibold text-blue-dark">Personal project &middot; MATLAB toolbox</p>
+        <h3 class="mt-1 text-2xl text-blue">3D calibration for skilled reaching boxes</h3>
+        <p class="mt-2">A MATLAB toolbox that turns images of a multi-sided checkerboard and a mirror view into reconstruction parameters. Paired with DeepLabCut, it gives 3D paw and digit trajectories from video. Nothing in it is specific to DeepLabCut, so any calibration images with a checkerboard and at least one mirror will work. Co-developed with Dr. Daniel Leventhal.</p>
+        <img class="mt-4 aspect-[4/3] w-full rounded object-cover" src="/assets/images/calibration-marked.webp" width="1000" height="502" loading="lazy" alt="The same cube with each checkerboard corner marked by a colored dot for calibration" />
+        <a class="link mt-auto pt-4" href="https://github.com/LeventhalLab/boxCalibration" target="_blank" rel="noopener">Code and docs on GitHub<span class="sr-only"> (opens in a new tab)</span></a>
+      </article>
+
+      <article class="card md:col-span-2">
         <p class="text-sm font-semibold text-blue-dark">Open source</p>
-        <h2 class="mt-1 text-2xl text-blue">Code on GitHub</h2>
+        <h3 class="mt-1 text-2xl text-blue">Code on GitHub</h3>
         <p class="mt-2">Data engineering and analysis projects from graduate school and beyond.</p>
         <a class="link mt-auto pt-4" href="https://github.com/kristakernodle" target="_blank" rel="noopener">github.com/kristakernodle<span class="sr-only"> (opens in a new tab)</span></a>
       </article>
+      </div>
     </section>
+
   </main>
 
   <!--include:footer -->
