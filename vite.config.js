@@ -30,6 +30,15 @@ const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, 
 const unwrap = (s = '') => s.replace(/^<!\[CDATA\[|\]\]>$/g, '').trim()
 const field = (xml, tag) => unwrap((xml.match(new RegExp(`<${tag}[^>]*>([\\s\\S]*?)</${tag}>`)) || [])[1])
 
+// Substack serves cover images through its CDN; ask it for an 800px-wide copy.
+function sizeImage(url) {
+  if (!url || !url.startsWith('https://substackcdn.com/image/fetch/')) return ''
+  const sized = /w_\d+/.test(url) ? url.replace(/w_\d+/, 'w_800') : url.replace(/^(https:\/\/substackcdn\.com\/image\/fetch\/\$s_![^,]*!,)/, '$1w_800,c_limit,')
+  return sized.replace(/c_limit,c_limit/, 'c_limit')
+}
+
+const cover = (p, cls) => (p.image ? `<img class="${cls}" src="${esc(p.image)}" alt="" loading="lazy" />` : '')
+
 // Reads the Substack RSS feed at build time. Never fails the build: if the
 // feed is unreachable the page falls back to a link to Substack.
 async function loadPosts() {
@@ -43,6 +52,7 @@ async function loadPosts() {
       link: field(item, 'link'),
       date: new Date(field(item, 'pubDate')),
       summary: field(item, 'description'),
+      image: sizeImage((item.match(/<enclosure[^>]*url="([^"]+)"/) || [])[1]),
     }))
   } catch (err) {
     console.warn(`[substack] could not read feed (${err.message}); rendering fallback`)
@@ -61,11 +71,11 @@ function substackPosts() {
         const posts = await loadPosts()
         const fmt = new Intl.DateTimeFormat('en-US', { dateStyle: 'long', timeZone: 'UTC' })
         const out = posts.length
-          ? posts.map((p) => `<article class="card"><p class="text-sm font-semibold text-ink"><time datetime="${p.date.toISOString()}">${fmt.format(p.date)}</time></p><h2 class="mt-1 text-2xl text-blue"><a class="hover:underline" href="${esc(p.link)}" target="_blank" rel="noopener">${esc(p.title)}<span class="sr-only"> (opens in a new tab)</span></a></h2>${p.summary ? `<p class="mt-2">${esc(p.summary)}</p>` : ''}<a class="link mt-auto pt-4" href="${esc(p.link)}" target="_blank" rel="noopener">Read on Substack<span class="sr-only">: ${esc(p.title)}</span></a></article>`).join('\n')
+          ? posts.map((p) => `<article class="card">${cover(p, 'mb-4 aspect-[16/9] w-full rounded object-cover')}<p class="text-sm font-semibold text-ink"><time datetime="${p.date.toISOString()}">${fmt.format(p.date)}</time></p><h2 class="mt-1 text-2xl text-blue"><a class="hover:underline" href="${esc(p.link)}" target="_blank" rel="noopener">${esc(p.title)}<span class="sr-only"> (opens in a new tab)</span></a></h2>${p.summary ? `<p class="mt-2">${esc(p.summary)}</p>` : ''}<a class="link mt-auto pt-4" href="${esc(p.link)}" target="_blank" rel="noopener">Read on Substack<span class="sr-only">: ${esc(p.title)}</span></a></article>`).join('\n')
           : '<p class="card md:col-span-2">Posts are on Substack. Use the button above to read them.</p>'
         const [p] = posts
         const latest = p
-          ? `<a class="card no-underline hover:border-blue" href="${esc(p.link)}" target="_blank" rel="noopener"><p class="text-sm font-semibold">Latest essay &middot; <time datetime="${p.date.toISOString()}">${fmt.format(p.date)}</time></p><h3 class="mt-1 text-xl text-blue">${esc(p.title)}<span class="sr-only"> (opens in a new tab)</span></h3>${p.summary ? `<p class="mt-2">${esc(p.summary)}</p>` : ''}<span class="mt-auto pt-4 font-semibold text-blue-dark">Read on Substack &rarr;</span></a>`
+          ? `<a class="card no-underline hover:border-blue" href="${esc(p.link)}" target="_blank" rel="noopener">${cover(p, 'mb-4 aspect-[16/9] w-full rounded object-cover')}<p class="text-sm font-semibold">Latest essay &middot; <time datetime="${p.date.toISOString()}">${fmt.format(p.date)}</time></p><h3 class="mt-1 text-xl text-blue">${esc(p.title)}<span class="sr-only"> (opens in a new tab)</span></h3>${p.summary ? `<p class="mt-2">${esc(p.summary)}</p>` : ''}<span class="mt-auto pt-4 font-semibold text-blue-dark">Read on Substack &rarr;</span></a>`
           : '<a class="card no-underline hover:border-blue" href="/essays.html"><p class="text-sm font-semibold">Essays</p><h3 class="mt-1 text-xl text-blue">Read my essays</h3><span class="mt-auto pt-4 font-semibold text-blue-dark">See all essays &rarr;</span></a>'
         return html.replace('<!--substack-posts-->', out).replace('<!--substack-latest-->', latest)
       },
