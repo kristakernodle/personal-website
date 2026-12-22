@@ -71,7 +71,7 @@ function substackPosts() {
         const posts = await loadPosts()
         const fmt = new Intl.DateTimeFormat('en-US', { dateStyle: 'long', timeZone: 'UTC' })
         const out = posts.length
-          ? posts.map((p) => `<article class="card">${cover(p, 'mx-auto mb-4 aspect-[16/9] w-full max-w-[22rem] rounded object-cover')}<p class="text-sm font-semibold text-ink"><time datetime="${p.date.toISOString()}">${fmt.format(p.date)}</time></p><h2 class="mt-1 text-2xl text-blue"><a class="hover:underline" href="${esc(p.link)}" target="_blank" rel="noopener">${esc(p.title)}<span class="sr-only"> (opens in a new tab)</span></a></h2>${p.summary ? `<p class="mt-2">${esc(p.summary)}</p>` : ''}<a class="link mt-auto pt-4" href="${esc(p.link)}" target="_blank" rel="noopener">Read on Substack<span class="sr-only">: ${esc(p.title)}</span></a></article>`).join('\n')
+          ? posts.map((p) => `<article class="card">${cover(p, 'mx-auto mb-4 aspect-[16/9] w-full max-w-[30rem] rounded object-cover')}<p class="text-sm font-semibold text-ink"><time datetime="${p.date.toISOString()}">${fmt.format(p.date)}</time></p><h2 class="mt-1 text-2xl text-blue"><a class="hover:underline" href="${esc(p.link)}" target="_blank" rel="noopener">${esc(p.title)}<span class="sr-only"> (opens in a new tab)</span></a></h2>${p.summary ? `<p class="mt-2">${esc(p.summary)}</p>` : ''}<a class="link mt-auto pt-4" href="${esc(p.link)}" target="_blank" rel="noopener">Read on Substack<span class="sr-only">: ${esc(p.title)}</span></a></article>`).join('\n')
           : '<p class="card">Posts are on Substack. Use the button above to read them.</p>'
         const [p] = posts
         const latest = p
