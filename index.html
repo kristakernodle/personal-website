@@ -21,19 +21,19 @@
 <body>
   <!--include:header home=aria-current="page" -->
 
-  <main id="main">
-    <section class="mx-auto flex w-11/12 max-w-6xl flex-col items-center gap-8 py-10 md:flex-row md:gap-12 md:py-16">
-      <img class="aspect-square w-[min(70vw,18rem)] shrink-0 rounded-full border-4 border-yellow object-cover md:order-2 md:w-56 lg:w-72 xl:w-80" src="/assets/images/profile.webp" width="800" height="800" alt="Portrait of Krista Kernodle" fetchpriority="high">
-      <div class="text-center md:order-1 md:text-left">
+  <main id="main" class="text-center">
+    <section class="mx-auto flex w-11/12 max-w-3xl flex-col items-center gap-8 py-10 md:py-14">
+      <img class="aspect-square w-[min(70vw,18rem)] shrink-0 rounded-full border-4 border-yellow object-cover md:w-64" src="/assets/images/profile.webp" width="800" height="800" alt="Portrait of Krista Kernodle" fetchpriority="high">
+      <div>
         <h1 class="text-4xl font-bold text-blue md:text-5xl lg:text-6xl">Krista Kernodle</h1>
         <p class="mt-2 text-xl font-semibold md:text-2xl">Sr Solutions Engineer at Databricks</p>
-        <p class="mt-4 max-w-xl text-lg md:text-xl">PhD neuroscientist turned solutions engineer, turning AI platform capabilities into enterprise outcomes.</p>
-        <div class="mt-6 flex flex-wrap items-center justify-center gap-x-6 gap-y-3 md:justify-start">
+        <p class="mx-auto mt-4 max-w-xl text-lg md:text-xl">PhD neuroscientist turned solutions engineer, turning AI platform capabilities into enterprise outcomes.</p>
+        <div class="mt-6 flex flex-wrap items-center justify-center gap-x-6 gap-y-3">
           <a class="btn btn-accent text-lg" href="/resume.html">View resume</a>
           <a class="link text-lg font-semibold no-underline hover:underline" href="/projects.html">Projects <span aria-hidden="true">&rarr;</span></a>
           <a class="link text-lg font-semibold no-underline hover:underline" href="/essays.html">Essays <span aria-hidden="true">&rarr;</span></a>
         </div>
-        <ul class="mt-6 flex items-center justify-center gap-5 md:justify-start" aria-label="Social links">
+        <ul class="mt-6 flex items-center justify-center gap-5" aria-label="Social links">
           <li><a class="block rounded hover:opacity-70" href="https://www.linkedin.com/in/kristakernodle/" target="_blank" rel="noopener"><img class="w-9" src="/assets/icons/iconLinkedin.svg" alt="LinkedIn" width="36" height="36"></a></li>
           <li><a class="block rounded hover:opacity-70" href="https://github.com/kristakernodle" target="_blank" rel="noopener"><img class="w-9" src="/assets/icons/iconGithub.svg" alt="GitHub" width="36" height="36"></a></li>
           <li><a class="block rounded text-ink hover:opacity-70" href="https://drkristak.substack.com/" target="_blank" rel="noopener" aria-label="Substack"><svg class="w-9" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22.54 8.4H1.46V5.7h21.08v2.7zM1.46 10.8V24L12 18.1 22.54 24V10.8H1.46zM22.54 0H1.46v2.7h21.08V0z"/></svg></a></li>
@@ -48,9 +48,9 @@
       <p>Krista now works at Databricks as a Sr Solutions Engineer, partnering with industry scientists and business leaders to create solutions for experimental data and lab operations.</p>
     </section>
 
-    <section class="mx-auto w-11/12 max-w-6xl pb-14" aria-labelledby="featured">
+    <section class="mx-auto w-11/12 max-w-3xl pb-14" aria-labelledby="featured">
       <h2 id="featured" class="section-title">Featured</h2>
-      <div class="grid gap-4 md:grid-cols-3">
+      <div class="grid gap-4">
         <!--substack-latest-->
         <a class="card no-underline hover:border-blue" href="https://www.tetrascience.com/tetraconnect/building-trust-through-unified-data-access" target="_blank" rel="noopener">
           <p class="text-sm font-semibold">Hosted &middot; TetraConnect &middot; 2024</p>
