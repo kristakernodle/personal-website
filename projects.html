@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png" />
+  <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  <title>Projects | Krista Kernodle</title>
+  <meta name="description" content="Dissertation research on dystonia, published work, and code by Krista Kernodle." />
+  <link rel="canonical" href="https://kristakernodle.com/projects.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Krista Kernodle" />
+  <meta property="og:title" content="Projects | Krista Kernodle" />
+  <meta property="og:description" content="Dissertation research on dystonia, published work, and code by Krista Kernodle." />
+  <meta property="og:url" content="https://kristakernodle.com/projects.html" />
+  <meta property="og:image" content="https://kristakernodle.com/assets/images/profile.webp" />
+  <meta name="twitter:card" content="summary" />
+  <script type="module" src="/src/main.js"></script>
+</head>
+<body>
+  <!--include:header projects=aria-current="page" -->
+
+  <main id="main" class="overflow-x-clip text-center">
+    <section class="panel bg-grey-light/25 text-center">
+      <h1 class="text-3xl text-blue">Projects</h1>
+      <p class="text-lg">Research, publications, and open-source tools.</p>
+    </section>
+
+    <section class="mx-auto my-6 grid w-11/12 max-w-3xl gap-4">
+      <article class="card">
+        <p class="text-sm font-semibold text-blue-dark">Publication &middot; Behavioural Brain Research, 2022</p>
+        <h2 class="mt-1 text-2xl text-blue">A dystonia mouse model with motor and sequencing deficits paralleling human disease</h2>
+        <p class="mt-2">Kernodle, K., Bakerian, A. M., Cropsey, A., Dauer, W. T., &amp; Leventhal, D. K. <em>Behavioural Brain Research</em>, 426, 113844.</p>
+        <a class="link mt-auto pt-4" href="https://doi.org/10.1016/j.bbr.2022.113844" target="_blank" rel="noopener">doi:10.1016/j.bbr.2022.113844<span class="sr-only"> (opens in a new tab)</span></a>
+      </article>
+
+      <article class="card">
+        <p class="text-sm font-semibold text-blue-dark">PhD dissertation &middot; University of Michigan</p>
+        <h2 class="mt-1 text-2xl text-blue">Identification of Complex Motor Abnormalities in a Mouse Model of Dystonia</h2>
+        <p class="mt-2">This work establishes cortically-dependent motor abnormalities in a genetic mouse model of dystonia. Built an Arduino-based behavioral task and computational pipelines (Python, MATLAB, DeepLabCut) for high-throughput phenotyping and kinematic analysis.</p>
+        <a class="link mt-auto pt-4" href="https://deepblue.lib.umich.edu/items/3209d774-472e-4729-8a63-174390888790" target="_blank" rel="noopener">Read it on Deep Blue<span class="sr-only"> (opens in a new tab)</span></a>
+      </article>
+
+      <article class="card">
+        <div class="mb-4 grid w-full grid-cols-2 gap-2">
+          <img class="aspect-[4/3] w-full rounded object-cover object-[50%_25%]" src="/assets/images/reaching-chamber.webp" width="1000" height="1007" loading="lazy" alt="Skilled reaching chamber with mirrors, a lamp and a camera on a white platform" />
+          <img class="aspect-[4/3] w-full rounded object-cover" src="/assets/images/reaching-controller.webp" width="1000" height="632" loading="lazy" alt="Inside the controller enclosure: an Arduino Mega with an Adafruit motor shield and screw terminals" />
+        </div>
+        <p class="text-sm font-semibold text-blue-dark">PhD project &middot; Open-source hardware and firmware</p>
+        <h2 class="mt-1 text-2xl text-blue">Automated skilled reaching box</h2>
+        <p class="mt-2">Built during my PhD and open for anyone to use: an Arduino-controlled version of the mouse single-pellet reaching task. A handheld remote drives an actuator that moves a rod and presents sugar pellets, so each reach can be recorded on camera without a person handling the animal. The chamber follows Farr and Whishaw (2002) and the automated system follows Ellens et al. (2016). Wiring diagrams and firmware are free to reuse and adapt.</p>
+        <a class="link mt-auto pt-4" href="https://github.com/LeventhalLab/automatedSkilledReaching_arduino" target="_blank" rel="noopener">Code and wiring diagrams on GitHub<span class="sr-only"> (opens in a new tab)</span></a>
+      </article>
+
+      <article class="card">
+        <img class="mx-auto mb-4 aspect-[4/3] w-full max-w-[22rem] rounded object-cover" src="/assets/images/calibration-cube.webp" width="1000" height="502" loading="lazy" alt="A checkerboard cube suspended in a reaching box, seen directly and in the side mirrors" />
+        <p class="text-sm font-semibold text-blue-dark">PhD project &middot; Open-source MATLAB toolbox</p>
+        <h2 class="mt-1 text-2xl text-blue">3D calibration for skilled reaching boxes</h2>
+        <p class="mt-2">Developed during my PhD and open for anyone to use: a MATLAB toolbox that turns images of a multi-sided checkerboard and a mirror view into reconstruction parameters. Paired with DeepLabCut, it gives 3D paw and digit trajectories from video. It is not tied to DeepLabCut, so any calibration images with a checkerboard and at least one mirror will work. Co-developed with Dr. Daniel Leventhal.</p>
+        <a class="link mt-auto pt-4" href="https://github.com/LeventhalLab/boxCalibration" target="_blank" rel="noopener">Code and docs on GitHub<span class="sr-only"> (opens in a new tab)</span></a>
+      </article>
+
+      <article class="card">
+        <p class="text-sm font-semibold text-blue-dark">Publication &middot; JoVE, 2019</p>
+        <h2 class="mt-1 text-2xl text-blue">Automated rat single-pellet reaching with 3-dimensional reconstruction of paw and digit trajectories</h2>
+        <p class="mt-2">Bova, A., Kernodle, K., et al. J. Vis. Exp. (149), e59979.</p>
+        <a class="link mt-auto pt-4" href="https://doi.org/10.3791/59979" target="_blank" rel="noopener">doi:10.3791/59979<span class="sr-only"> (opens in a new tab)</span></a>
+      </article>
+
+      <article class="card">
+        <p class="text-sm font-semibold text-blue-dark">Open source</p>
+        <h2 class="mt-1 text-2xl text-blue">Code on GitHub</h2>
+        <p class="mt-2">Data engineering and analysis projects from graduate school and beyond.</p>
+        <a class="link mt-auto pt-4" href="https://github.com/kristakernodle" target="_blank" rel="noopener">github.com/kristakernodle<span class="sr-only"> (opens in a new tab)</span></a>
+      </article>
+    </section>
+  </main>
+
+  <!--include:footer -->
+</body>
+</html>
