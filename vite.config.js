@@ -44,7 +44,7 @@ const cover = (p, cls) => (p.image ? `<img class="${cls}" src="${esc(p.image)}" 
 async function loadPosts() {
   if (feedCache) return feedCache
   try {
-    const res = await fetch(FEED, { headers: { 'user-agent': 'Mozilla/5.0 (site build)' }, signal: AbortSignal.timeout(15000) })
+    const res = await fetch(`${FEED}?t=${Date.now()}`, { headers: { 'user-agent': 'Mozilla/5.0 (site build)' }, signal: AbortSignal.timeout(15000) })
     if (!res.ok) throw new Error(`HTTP ${res.status}`)
     const xml = await res.text()
     feedCache = [...xml.matchAll(/<item>([\s\S]*?)<\/item>/g)].map(([, item]) => ({
